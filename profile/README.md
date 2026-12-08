@@ -1,6 +1,6 @@
-<img src="banner.png" alt="bespoke bits: carefully crafted apps" width="100%">
+<img src="banner.png" alt="bespoke bits: we make apps, tailored to fit" width="100%">
 
-carefully crafted apps
+we make apps, tailored to fit
 
 | app | what it is | status |
 |---|---|---|
