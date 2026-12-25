@@ -1,4 +1,4 @@
-<img src="banner.png" alt="bespoke bits: we make apps, tailored to fit" width="100%">
+<img src="https://raw.githubusercontent.com/bespokebits/.github/main/profile/banner.png" alt="bespoke bits: we make apps, tailored to fit" width="100%">
 
 we make apps, tailored to fit
 
